@@ -1,0 +1,1361 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MetroPark — Live Slot Map &amp; Booking</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="71fe42669bcf524d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#166534',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#92400E',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#004343',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F5C5C',
+        'light-on-primary-container': '#90D2D1',
+        'light-secondary': '#4B6362',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CBE5E4',
+        'light-on-secondary-container': '#1D3434',
+        'light-tertiary': '#6F2000',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#92330D',
+        'light-on-tertiary-container': '#FFB49C',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF8',
+        'light-on-background': '#191C1B',
+        'light-surface': '#F9FAF8',
+        'light-surface-dim': '#D9DAD8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F2',
+        'light-surface-container': '#EDEEEC',
+        'light-surface-container-high': '#E7E8E6',
+        'light-surface-container-highest': '#E2E3E1',
+        'light-on-surface': '#191C1B',
+        'light-surface-variant': '#DBE4E4',
+        'light-on-surface-variant': '#3F4948',
+        'light-outline': '#6F7978',
+        'light-outline-variant': '#BFC8C8',
+        'light-inverse-surface': '#2E3130',
+        'light-inverse-on-surface': '#F0F1EF',
+        'light-inverse-primary': '#90D2D1',
+        'dark-primary': '#90D2D1',
+        'dark-on-primary': '#003737',
+        'dark-primary-container': '#0F5C5C',
+        'dark-on-primary-container': '#90D2D1',
+        'dark-secondary': '#B2CBCB',
+        'dark-on-secondary': '#1D3434',
+        'dark-secondary-container': '#334B4B',
+        'dark-on-secondary-container': '#A1BAB9',
+        'dark-tertiary': '#FFB59C',
+        'dark-on-tertiary': '#5C1900',
+        'dark-tertiary-container': '#92330D',
+        'dark-on-tertiary-container': '#FFB49C',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111413',
+        'dark-on-background': '#E2E3E1',
+        'dark-surface': '#111413',
+        'dark-surface-dim': '#111413',
+        'dark-surface-bright': '#373A39',
+        'dark-surface-container-lowest': '#0C0F0E',
+        'dark-surface-container-low': '#191C1B',
+        'dark-surface-container': '#1D201F',
+        'dark-surface-container-high': '#282A2A',
+        'dark-surface-container-highest': '#333534',
+        'dark-on-surface': '#E2E3E1',
+        'dark-surface-variant': '#3F4948',
+        'dark-on-surface-variant': '#BFC8C8',
+        'dark-outline': '#899392',
+        'dark-outline-variant': '#3F4948',
+        'dark-inverse-surface': '#E2E3E1',
+        'dark-inverse-on-surface': '#2E3130',
+        'dark-inverse-primary': '#216868',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Manrope:wght@600;700&amp;family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top App Shell -->
+    <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <!-- Brand -->
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">local_parking</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-on-surface leading-none">MetroPark</span>
+            <span class="text-body-sm text-light-on-surface-variant">Central Civic Garage · B1–P2</span>
+          </div>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-1">
+          <button type="button" id="nav-map-btn" data-view="map" aria-current="page" class="nav-tab px-3.5 py-2 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            Live Slot Map
+          </button>
+          <button type="button" id="nav-passes-btn" data-view="passes" class="nav-tab px-3.5 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change">
+            <span>Active Passes</span>
+            <span id="passes-count-badge" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-surface-container-high text-light-on-surface tabular-nums">1</span>
+          </button>
+          <button type="button" id="nav-gates-btn" data-view="gates" class="nav-tab px-3.5 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+            Occupancy &amp; Gates
+          </button>
+        </nav>
+
+        <!-- Driver vs Fleet Mode Switcher -->
+        <div class="flex items-center gap-2">
+          <div class="inline-flex rounded border border-light-outline-variant bg-light-surface-container-low p-0.5" role="group" aria-label="Booking mode">
+            <button type="button" id="mode-driver-btn" aria-pressed="true" class="px-3 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold border border-light-outline-variant transition-colors duration-state-change ease-state-change">
+              Driver
+            </button>
+            <button type="button" id="mode-fleet-btn" aria-pressed="false" class="px-3 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change">
+              Fleet
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Strip -->
+      <nav aria-label="Mobile navigation" class="md:hidden border-t border-light-outline-variant px-4 py-2 flex items-center gap-2 overflow-x-auto">
+        <button type="button" data-view="map" aria-current="page" class="nav-tab-mobile px-3 py-1.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm font-semibold whitespace-nowrap">
+          Live Slot Map
+        </button>
+        <button type="button" data-view="passes" class="nav-tab-mobile px-3 py-1.5 rounded text-light-on-surface-variant font-label text-body-sm font-semibold whitespace-nowrap inline-flex items-center gap-1.5">
+          <span>Active Passes</span>
+          <span id="passes-count-badge-mobile" class="font-mono text-mono-sm px-1.5 py-0.5 rounded bg-light-surface-container-high text-light-on-surface tabular-nums">1</span>
+        </button>
+        <button type="button" data-view="gates" class="nav-tab-mobile px-3 py-1.5 rounded text-light-on-surface-variant font-label text-body-sm font-semibold whitespace-nowrap">
+          Occupancy &amp; Gates
+        </button>
+      </nav>
+    </header>
+
+    <!-- Main Workspace -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 flex flex-col gap-6">
+      <div id="view-map" class="flex flex-col gap-6">
+
+      <!-- Page Header & Live Capacity Summary -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div>
+          <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface text-balance">
+            Live Slot Map &amp; Booking
+          </h1>
+          <p class="text-body-md text-light-on-surface-variant mt-1 text-pretty">
+            Select an open bay on the floorplan to lock your rate and issue an LPR gate pass.
+          </p>
+        </div>
+
+        <!-- Live Facility Telemetry -->
+        <div class="flex items-center gap-4 bg-light-surface-container-lowest border border-light-outline-variant rounded px-4 py-2.5">
+          <div class="flex flex-col">
+            <span class="text-body-sm text-light-on-surface-variant">Available on level</span>
+            <span id="level-availability-readout" class="font-mono text-mono-md text-light-primary tabular-nums">14 / 24 BAYS OPEN</span>
+          </div>
+          <div class="h-8 w-px bg-light-outline-variant"></div>
+          <div class="flex flex-col">
+            <span class="text-body-sm text-light-on-surface-variant">Gate status</span>
+            <span class="font-mono text-mono-sm text-on-success-container bg-success-container px-2 py-0.5 rounded-sm">LPR ONLINE</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top Filter Ribbon -->
+      <section aria-label="Level and bay filters" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 flex flex-col gap-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <!-- Level Tabs -->
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Garage level">
+            <button type="button" role="tab" aria-selected="true" data-level="B1" class="level-tab px-3.5 py-2 rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change">
+              <span>Level B1 · Arrival</span>
+              <span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container tabular-nums">14</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-level="P1" class="level-tab px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change">
+              <span>Level P1 · Commuter</span>
+              <span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant tabular-nums">17</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-level="P2" class="level-tab px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change">
+              <span>Level P2 · Fleet &amp; EV</span>
+              <span class="font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant tabular-nums">19</span>
+            </button>
+          </div>
+
+          <!-- Arrival & Duration Window -->
+          <div class="flex flex-wrap items-center gap-3">
+            <label class="flex items-center gap-2">
+              <span class="text-body-sm font-semibold text-light-on-surface-variant">Arrival</span>
+              <select id="arrival-time-select" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm py-1.5 pl-2.5 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="14:00" selected>14:00 Today</option>
+                <option value="15:00">15:00 Today</option>
+                <option value="16:00">16:00 Today</option>
+                <option value="17:00">17:00 Today</option>
+                <option value="08:00">08:00 Tomorrow</option>
+              </select>
+            </label>
+
+            <label class="flex items-center gap-2">
+              <span class="text-body-sm font-semibold text-light-on-surface-variant">Duration</span>
+              <select id="duration-select" class="rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm py-1.5 pl-2.5 pr-8 focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="1">1 hr</option>
+                <option value="2">2 hrs</option>
+                <option value="3" selected>3 hrs</option>
+                <option value="4">4 hrs</option>
+                <option value="8">8 hrs (Day)</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Capability Filter Chips -->
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter by bay capability">
+            <!-- COMPONENT: chip-filter-selected -->
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="body-sm">All Bays</span>
+            </button>
+
+            <!-- COMPONENT: chip-with-icon -->
+            <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="filter" data-filter="ev" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-body-md text-light-tertiary" aria-hidden="true">ev_station</span>
+              <span data-design-text-token="body-sm">EV Fast Charge</span>
+            </button>
+
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="ada" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">accessible</span>
+              <span data-design-text-token="body-sm">ADA Accessible</span>
+            </button>
+
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" data-filter="fleet" aria-pressed="false" type="button" class="filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-body-md text-light-secondary" aria-hidden="true">local_shipping</span>
+              <span data-design-text-token="body-sm">Fleet / Oversize</span>
+            </button>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="material-symbols-outlined text-body-md text-light-on-surface-variant absolute left-2.5 pointer-events-none">search</span>
+              <input id="bay-search-input" type="search" placeholder="Find bay (A04)" aria-label="Search bay ID" class="w-48 pl-8 pr-2.5 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-sm placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+            <span id="mode-helper-text" class="text-body-sm text-light-on-surface-variant">
+              Driver mode: click any open bay to select
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Architectural Floorplan Bay Map -->
+      <section id="slot-map" aria-label="Interactive parking floorplan" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-4 sm:p-6 flex flex-col gap-5">
+        <!-- Map Header -->
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <span class="font-headline text-headline-md text-light-on-surface" id="map-level-title">Level B1 — North &amp; South Wings</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant bg-light-surface-container px-2 py-0.5 rounded-sm">CLEARANCE 2.4M</span>
+          </div>
+
+          <!-- Status Legend -->
+          <div class="flex flex-wrap items-center gap-4 text-body-sm text-light-on-surface-variant">
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-success-container border border-success"></span>
+              <span>Open</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-light-primary border border-light-primary"></span>
+              <span>Selected</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-warning-container border border-warning"></span>
+              <span>Held</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-light-surface-container-high border border-light-outline-variant"></span>
+              <span>Occupied</span>
+            </span>
+          </div>
+        </div>
+
+        <!-- North Wing (Rows A & B) -->
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="text-body-sm font-semibold text-light-on-surface-variant uppercase tracking-wide">North Wing · Rows A &amp; B (Near Civic Elevator)</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">BAYS A01–B06</span>
+          </div>
+          <div id="north-wing-grid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Central Drive Lane -->
+        <div class="bg-light-surface-container border-y border-dashed border-light-outline-variant py-2.5 px-4 flex items-center justify-between gap-2 rounded-sm">
+          <div class="inline-flex items-center gap-1.5 text-body-sm font-mono text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">arrow_forward</span>
+            <span>ENTRY GATE A · LPR CAM 01</span>
+          </div>
+          <div class="hidden sm:inline-flex items-center gap-1.5 text-body-sm font-semibold text-light-on-surface bg-light-surface-container-lowest border border-light-outline-variant px-2.5 py-0.5 rounded-sm">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">elevator</span>
+            <span>CIVIC PLAZA ELEVATOR</span>
+          </div>
+          <div class="inline-flex items-center gap-1.5 text-body-sm font-mono text-light-on-surface-variant">
+            <span>EXIT GATE B</span>
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">arrow_forward</span>
+          </div>
+        </div>
+
+        <!-- South Wing (Rows C & D) -->
+        <div class="flex flex-col gap-2">
+          <div class="flex items-center justify-between">
+            <span class="text-body-sm font-semibold text-light-on-surface-variant uppercase tracking-wide">South Wing · Rows C &amp; D (Express Ramp)</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant">BAYS C01–D06</span>
+          </div>
+          <div id="south-wing-grid" class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-6 gap-3">
+            <!-- Populated by JS -->
+          </div>
+        </div>
+
+        <!-- Inline Status Notice (for occupied bay clicks or filter feedback) -->
+        <div id="map-feedback-bar" class="hidden rounded border border-light-outline-variant bg-light-surface-container-low px-4 py-2.5 text-body-sm text-light-on-surface flex items-center justify-between gap-3">
+          <span id="map-feedback-text"></span>
+          <button type="button" id="map-feedback-dismiss" class="text-body-sm font-semibold text-light-primary hover:underline">Dismiss</button>
+        </div>
+      </section>
+
+      <!-- Slide-In / Sticky Booking & Gate Pass Summary -->
+      <section id="booking-summary-panel" aria-label="Booking summary and confirmation" class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 transition-opacity duration-surface-enter ease-surface-enter">
+        <!-- Empty State (before a bay is selected) -->
+        <div id="summary-empty-state" class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded bg-light-surface-container flex items-center justify-center text-light-on-surface-variant">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">touch_app</span>
+            </div>
+            <div>
+              <h2 class="font-headline text-headline-md text-light-on-surface">No bay selected yet</h2>
+              <p class="text-body-sm text-light-on-surface-variant">Choose any green Open bay above to preview your rate and issue a digital gate pass.</p>
+            </div>
+          </div>
+          <button type="button" id="quick-pick-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">bolt</span>
+            <span>Auto-pick closest open bay</span>
+          </button>
+        </div>
+
+        <!-- Active Selection Form -->
+        <form id="summary-booking-form" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-5 items-end">
+          <div class="lg:col-span-3 flex flex-col gap-2">
+            <div class="flex items-center justify-between gap-2">
+              <span class="text-body-sm font-semibold text-light-on-surface-variant uppercase">Selected Bay</span>
+              <button type="button" id="clear-selection-btn" class="text-body-sm font-semibold text-light-primary hover:underline">Clear</button>
+            </div>
+            <div id="selected-bays-chips" class="flex flex-wrap items-center gap-2">
+              <!-- Populated by JS -->
+            </div>
+            <p id="selected-window-summary" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">
+              Level B1 · 14:00–17:00 (3h)
+            </p>
+          </div>
+
+          <div class="lg:col-span-3">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm font-semibold text-light-on-surface">License plate</span>
+              <input id="plate-input" type="text" value="CA-7TRK92" required placeholder="CA-7TRK92" class="w-full px-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-mono text-mono-md uppercase placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <div class="lg:col-span-3">
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <span data-design-text-token="body-sm" class="font-label text-body-sm font-semibold text-light-on-surface">Pass recipient email</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute left-3 pointer-events-none">mail</span>
+                <input id="email-input" type="email" value="alex.chen@fleet.io" required placeholder="you@example.com" inputmode="email" class="w-full pl-10 pr-3 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </label>
+          </div>
+
+          <div class="lg:col-span-3 flex flex-col gap-2">
+            <div class="flex items-baseline justify-between">
+              <span class="text-body-sm text-light-on-surface-variant">Total</span>
+              <span id="booking-total-price" class="font-mono text-headline-md text-light-primary tabular-nums">$13.50</span>
+            </div>
+            <!-- COMPONENT: button-with-icon -->
+            <button id="confirm-booking-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg whitespace-nowrap transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">qr_code_2</span>
+              <span data-design-text-token="label-lg">Reserve Bay</span>
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmed Digital Gate Pass View -->
+        <div id="summary-pass-confirmed" class="hidden flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div class="flex items-start gap-4">
+            <!-- Crisp Inline SVG QR Code -->
+            <div class="w-20 h-20 rounded border border-light-outline-variant bg-light-surface-container-lowest p-1.5 shrink-0 flex items-center justify-center">
+              <svg viewBox="0 0 36 36" class="w-full h-full text-light-on-surface" aria-label="Gate Pass QR Code">
+                <rect x="2" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <rect x="5" y="5" width="4" height="4" fill="currentColor"></rect>
+                <rect x="24" y="2" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <rect x="27" y="5" width="4" height="4" fill="currentColor"></rect>
+                <rect x="2" y="24" width="10" height="10" fill="none" stroke="currentColor" stroke-width="2"></rect>
+                <rect x="5" y="27" width="4" height="4" fill="currentColor"></rect>
+                <rect x="15" y="4" width="3" height="3" fill="currentColor"></rect>
+                <rect x="15" y="10" width="6" height="3" fill="currentColor"></rect>
+                <rect x="4" y="15" width="4" height="4" fill="currentColor"></rect>
+                <rect x="12" y="16" width="5" height="5" fill="currentColor"></rect>
+                <rect x="20" y="16" width="4" height="4" fill="currentColor"></rect>
+                <rect x="27" y="15" width="6" height="4" fill="currentColor"></rect>
+                <rect x="16" y="24" width="4" height="4" fill="currentColor"></rect>
+                <rect x="23" y="23" width="5" height="5" fill="currentColor"></rect>
+                <rect x="30" y="29" width="4" height="4" fill="currentColor"></rect>
+                <rect x="16" y="30" width="5" height="4" fill="currentColor"></rect>
+              </svg>
+            </div>
+            <div class="flex flex-col gap-1">
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-mono-sm px-2 py-0.5 rounded-sm bg-success-container text-on-success-container">PASS ISSUED</span>
+                <span id="pass-id-readout" class="font-mono text-mono-sm text-light-on-surface-variant">#MP-8492</span>
+              </div>
+              <h2 id="pass-headline" class="font-headline text-headline-md text-light-on-surface">Bay A04 reserved until 17:00</h2>
+              <p id="pass-details" class="text-body-md text-light-on-surface-variant font-mono text-mono-sm">Plate CA-7TRK92 · Level B1 · $13.50 paid</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <button type="button" id="view-all-passes-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span>Manage in Active Passes</span>
+            </button>
+            <button type="button" id="book-another-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span>Book another bay</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      </div><!-- /#view-map -->
+
+      <!-- Active Passes & Reservations View -->
+      <div id="view-passes" class="hidden flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Active Passes &amp; Reservations</h1>
+            <p class="text-body-md text-light-on-surface-variant mt-1">Manage live LPR gate passes, extend parking windows, or release unused bays.</p>
+          </div>
+          <button type="button" id="passes-back-to-map-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span>Book New Bay</span>
+          </button>
+        </div>
+
+        <div id="passes-list-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div><!-- /#view-passes -->
+
+      <!-- Occupancy & Gates Console View -->
+      <div id="view-gates" class="hidden flex flex-col gap-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <h1 class="font-headline text-display-lg-mobile sm:text-display-lg text-light-on-surface">Occupancy &amp; Gate Console</h1>
+            <p class="text-body-md text-light-on-surface-variant mt-1">Real-time garage utilization, revenue telemetry, and LPR gate camera activity.</p>
+          </div>
+          <button type="button" id="simulate-lpr-btn" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded border border-light-primary bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+            <span>Simulate LPR Gate Entry</span>
+          </button>
+        </div>
+
+        <!-- Facility KPIs -->
+        <div id="gates-kpi-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Level Breakdown & LPR Event Log -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex flex-col gap-4">
+            <h2 class="font-headline text-headline-md text-light-on-surface">Level Capacity Breakdown</h2>
+            <div id="gates-level-bars" class="flex flex-col gap-4">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+
+          <section class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex flex-col gap-4">
+            <div class="flex items-center justify-between">
+              <h2 class="font-headline text-headline-md text-light-on-surface">Live LPR Gate Feed</h2>
+              <span class="font-mono text-mono-sm px-2 py-0.5 rounded-sm bg-success-container text-on-success-container">STREAMING</span>
+            </div>
+            <div id="lpr-event-log" class="flex flex-col gap-2.5">
+              <!-- Populated by JS -->
+            </div>
+          </section>
+        </div>
+      </div><!-- /#view-gates -->
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest py-4 px-4 sm:px-6">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-body-sm text-light-on-surface-variant">
+        <span>MetroPark Central Civic Garage · 420 Civic Center Blvd</span>
+        <span class="font-mono text-mono-sm">24/7 LPR Gate Support · Ext. 4400</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Domain data for MetroPark Central Garage (Levels B1, P1, P2)
+      const LEVELS = {
+        B1: {
+          title: 'Level B1 — North & South Wings',
+          bays: [
+            // North Wing: Row A & Row B
+            { id: 'A01', wing: 'north', type: 'ada', status: 'open', rate: 3.00 },
+            { id: 'A02', wing: 'north', type: 'ada', status: 'occupied', rate: 3.00, until: '16:30' },
+            { id: 'A03', wing: 'north', type: 'ev', status: 'occupied', rate: 4.50, until: '15:45' },
+            { id: 'A04', wing: 'north', type: 'ev', status: 'open', rate: 4.50 },
+            { id: 'A05', wing: 'north', type: 'ev', status: 'open', rate: 4.50 },
+            { id: 'A06', wing: 'north', type: 'standard', status: 'held', rate: 3.50, until: '14:15' },
+            { id: 'B01', wing: 'north', type: 'standard', status: 'open', rate: 3.50 },
+            { id: 'B02', wing: 'north', type: 'standard', status: 'occupied', rate: 3.50, until: '18:00' },
+            { id: 'B03', wing: 'north', type: 'standard', status: 'open', rate: 3.50 },
+            { id: 'B04', wing: 'north', type: 'ev', status: 'open', rate: 4.50 },
+            { id: 'B05', wing: 'north', type: 'standard', status: 'occupied', rate: 3.50, until: '17:15' },
+            { id: 'B06', wing: 'north', type: 'standard', status: 'open', rate: 3.50 },
+            // South Wing: Row C & Row D
+            { id: 'C01', wing: 'south', type: 'fleet', status: 'open', rate: 5.50 },
+            { id: 'C02', wing: 'south', type: 'fleet', status: 'open', rate: 5.50 },
+            { id: 'C03', wing: 'south', type: 'standard', status: 'occupied', rate: 3.50, until: '16:00' },
+            { id: 'C04', wing: 'south', type: 'standard', status: 'open', rate: 3.50 },
+            { id: 'C05', wing: 'south', type: 'standard', status: 'occupied', rate: 3.50, until: '19:00' },
+            { id: 'C06', wing: 'south', type: 'standard', status: 'open', rate: 3.50 },
+            { id: 'D01', wing: 'south', type: 'fleet', status: 'held', rate: 5.50, until: '14:20' },
+            { id: 'D02', wing: 'south', type: 'standard', status: 'open', rate: 3.50 },
+            { id: 'D03', wing: 'south', type: 'standard', status: 'occupied', rate: 3.50, until: '15:30' },
+            { id: 'D04', wing: 'south', type: 'standard', status: 'open', rate: 3.50 },
+            { id: 'D05', wing: 'south', type: 'ev', status: 'occupied', rate: 4.50, until: '17:45' },
+            { id: 'D06', wing: 'south', type: 'standard', status: 'open', rate: 3.50 }
+          ]
+        },
+        P1: {
+          title: 'Level P1 — Commuter Deck',
+          bays: [
+            { id: 'A01', wing: 'north', type: 'ada', status: 'open', rate: 3.00 },
+            { id: 'A02', wing: 'north', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'A03', wing: 'north', type: 'standard', status: 'occupied', rate: 3.25, until: '17:00' },
+            { id: 'A04', wing: 'north', type: 'ev', status: 'open', rate: 4.25 },
+            { id: 'A05', wing: 'north', type: 'ev', status: 'open', rate: 4.25 },
+            { id: 'A06', wing: 'north', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'B01', wing: 'north', type: 'standard', status: 'occupied', rate: 3.25, until: '18:30' },
+            { id: 'B02', wing: 'north', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'B03', wing: 'north', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'B04', wing: 'north', type: 'standard', status: 'held', rate: 3.25, until: '14:15' },
+            { id: 'B05', wing: 'north', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'B06', wing: 'north', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'C01', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'C02', wing: 'south', type: 'standard', status: 'occupied', rate: 3.25, until: '16:15' },
+            { id: 'C03', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'C04', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'C05', wing: 'south', type: 'standard', status: 'occupied', rate: 3.25, until: '17:30' },
+            { id: 'C06', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'D01', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'D02', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'D03', wing: 'south', type: 'standard', status: 'occupied', rate: 3.25, until: '18:00' },
+            { id: 'D04', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'D05', wing: 'south', type: 'standard', status: 'open', rate: 3.25 },
+            { id: 'D06', wing: 'south', type: 'standard', status: 'held', rate: 3.25, until: '14:30' }
+          ]
+        },
+        P2: {
+          title: 'Level P2 — Fleet & EV Hub',
+          bays: [
+            { id: 'A01', wing: 'north', type: 'ev', status: 'open', rate: 4.00 },
+            { id: 'A02', wing: 'north', type: 'ev', status: 'open', rate: 4.00 },
+            { id: 'A03', wing: 'north', type: 'ev', status: 'occupied', rate: 4.00, until: '16:45' },
+            { id: 'A04', wing: 'north', type: 'ev', status: 'open', rate: 4.00 },
+            { id: 'A05', wing: 'north', type: 'ev', status: 'open', rate: 4.00 },
+            { id: 'A06', wing: 'north', type: 'ev', status: 'open', rate: 4.00 },
+            { id: 'B01', wing: 'north', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'B02', wing: 'north', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'B03', wing: 'north', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'B04', wing: 'north', type: 'fleet', status: 'occupied', rate: 5.00, until: '19:00' },
+            { id: 'B05', wing: 'north', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'B06', wing: 'north', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'C01', wing: 'south', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'C02', wing: 'south', type: 'fleet', status: 'open', rate: 5.00 },
+            { id: 'C03', wing: 'south', type: 'standard', status: 'open', rate: 3.00 },
+            { id: 'C04', wing: 'south', type: 'standard', status: 'occupied', rate: 3.00, until: '17:00' },
+            { id: 'C05', wing: 'south', type: 'standard', status: 'open', rate: 3.00 },
+            { id: 'C06', wing: 'south', type: 'standard', status: 'open', rate: 3.00 },
+            { id: 'D01', wing: 'south', type: 'ada', status: 'open', rate: 3.00 },
+            { id: 'D02', wing: 'south', type: 'standard', status: 'open', rate: 3.00 },
+            { id: 'D03', wing: 'south', type: 'standard', status: 'occupied', rate: 3.00, until: '15:15' },
+            { id: 'D04', wing: 'south', type: 'standard', status: 'open', rate: 3.00 },
+            { id: 'D05', wing: 'south', type: 'standard', status: 'held', rate: 3.00, until: '14:20' },
+            { id: 'D06', wing: 'south', type: 'standard', status: 'open', rate: 3.00 }
+          ]
+        }
+      };
+
+      const state = {
+        view: 'map', // 'map' | 'passes' | 'gates'
+        level: 'B1',
+        filter: 'all',
+        searchQuery: '',
+        mode: 'driver', // 'driver' | 'fleet'
+        selectedBayIds: ['A04'],
+        confirmedPass: null,
+        passes: [
+          {
+            id: '#MP-4810',
+            level: 'B1',
+            bays: ['B02'],
+            plate: 'CA-7TRK92',
+            startTime: '14:00',
+            endTime: '18:00',
+            durationHours: 4,
+            total: 14.00,
+            remainingSec: 13420
+          }
+        ],
+        lprEvents: [
+          { time: '14:02:18', gate: 'ENTRY A · CAM 01', plate: 'CA-7TRK92', bay: 'B1 · B02', action: 'Verified Pass #MP-4810' },
+          { time: '13:58:41', gate: 'ENTRY A · CAM 01', plate: 'EV-902KLA', bay: 'B1 · A03', action: 'Walk-in LPR Session' },
+          { time: '13:51:09', gate: 'EXIT B · CAM 02', plate: 'CA-4MNP18', bay: 'P1 · C03', action: 'Gate Cleared ($10.50)' }
+        ]
+      };
+
+      // DOM elements
+      const viewMap = document.getElementById('view-map');
+      const viewPasses = document.getElementById('view-passes');
+      const viewGates = document.getElementById('view-gates');
+      const baySearchInput = document.getElementById('bay-search-input');
+
+      const northGrid = document.getElementById('north-wing-grid');
+      const southGrid = document.getElementById('south-wing-grid');
+      const levelTitleEl = document.getElementById('map-level-title');
+      const levelReadoutEl = document.getElementById('level-availability-readout');
+      const arrivalSelect = document.getElementById('arrival-time-select');
+      const durationSelect = document.getElementById('duration-select');
+      const modeDriverBtn = document.getElementById('mode-driver-btn');
+      const modeFleetBtn = document.getElementById('mode-fleet-btn');
+      const modeHelperText = document.getElementById('mode-helper-text');
+      const feedbackBar = document.getElementById('map-feedback-bar');
+      const feedbackText = document.getElementById('map-feedback-text');
+      const feedbackDismiss = document.getElementById('map-feedback-dismiss');
+
+      const summaryEmpty = document.getElementById('summary-empty-state');
+      const summaryForm = document.getElementById('summary-booking-form');
+      const summaryConfirmed = document.getElementById('summary-pass-confirmed');
+      const selectedChipsContainer = document.getElementById('selected-bays-chips');
+      const selectedWindowSummary = document.getElementById('selected-window-summary');
+      const totalPriceEl = document.getElementById('booking-total-price');
+      const confirmBtn = document.getElementById('confirm-booking-btn');
+      const clearSelectionBtn = document.getElementById('clear-selection-btn');
+      const quickPickBtn = document.getElementById('quick-pick-btn');
+      const bookAnotherBtn = document.getElementById('book-another-btn');
+      const viewAllPassesBtn = document.getElementById('view-all-passes-btn');
+      const passesBackToMapBtn = document.getElementById('passes-back-to-map-btn');
+      const passesCountBadge = document.getElementById('passes-count-badge');
+      const passesCountBadgeMobile = document.getElementById('passes-count-badge-mobile');
+
+      const passesListGrid = document.getElementById('passes-list-grid');
+      const gatesKpiGrid = document.getElementById('gates-kpi-grid');
+      const gatesLevelBars = document.getElementById('gates-level-bars');
+      const lprEventLog = document.getElementById('lpr-event-log');
+      const simulateLprBtn = document.getElementById('simulate-lpr-btn');
+
+      const plateInput = document.getElementById('plate-input');
+      const passHeadline = document.getElementById('pass-headline');
+      const passDetails = document.getElementById('pass-details');
+      const passIdReadout = document.getElementById('pass-id-readout');
+
+      function showFeedback(msg) {
+        feedbackText.textContent = msg;
+        feedbackBar.classList.remove('hidden');
+      }
+
+      function hideFeedback() {
+        feedbackBar.classList.add('hidden');
+      }
+
+      function getIconForType(type) {
+        if (type === 'ev') return { icon: 'ev_station', label: 'EV', color: 'text-light-tertiary' };
+        if (type === 'ada') return { icon: 'accessible', label: 'ADA', color: 'text-light-primary' };
+        if (type === 'fleet') return { icon: 'local_shipping', label: 'FLT', color: 'text-light-secondary' };
+        return null;
+      }
+
+      function computeEndTime(startStr, durationHours) {
+        const [hh, mm] = startStr.split(':').map(Number);
+        const endHour = (hh + durationHours) % 24;
+        return String(endHour).padStart(2, '0') + ':' + String(mm).padStart(2, '0');
+      }
+
+      function formatCountdown(totalSec) {
+        const hrs = Math.floor(totalSec / 3600);
+        const mins = Math.floor((totalSec % 3600) / 60);
+        const secs = totalSec % 60;
+        return `${String(hrs).padStart(2, '0')}:${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+      }
+
+      function updatePassBadges() {
+        const cnt = state.passes.length;
+        passesCountBadge.textContent = cnt;
+        if (passesCountBadgeMobile) passesCountBadgeMobile.textContent = cnt;
+      }
+
+      function switchView(nextView) {
+        state.view = nextView;
+        viewMap.classList.toggle('hidden', nextView !== 'map');
+        viewPasses.classList.toggle('hidden', nextView !== 'passes');
+        viewGates.classList.toggle('hidden', nextView !== 'gates');
+
+        document.querySelectorAll('.nav-tab').forEach(btn => {
+          const active = btn.dataset.view === nextView;
+          btn.setAttribute('aria-current', active ? 'page' : 'false');
+          if (active) {
+            btn.className = 'nav-tab px-3.5 py-2 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change';
+          } else {
+            btn.className = 'nav-tab px-3.5 py-2 rounded text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change';
+          }
+        });
+
+        document.querySelectorAll('.nav-tab-mobile').forEach(btn => {
+          const active = btn.dataset.view === nextView;
+          btn.setAttribute('aria-current', active ? 'page' : 'false');
+          if (active) {
+            btn.className = 'nav-tab-mobile px-3 py-1.5 rounded bg-light-secondary-container text-light-on-secondary-container font-label text-body-sm font-semibold whitespace-nowrap inline-flex items-center gap-1.5';
+          } else {
+            btn.className = 'nav-tab-mobile px-3 py-1.5 rounded text-light-on-surface-variant font-label text-body-sm font-semibold whitespace-nowrap inline-flex items-center gap-1.5';
+          }
+        });
+
+        if (nextView === 'passes') renderPassesView();
+        if (nextView === 'gates') renderGatesView();
+      }
+
+      function renderBays() {
+        const levelData = LEVELS[state.level];
+        levelTitleEl.textContent = levelData.title;
+
+        const openCount = levelData.bays.filter(b => b.status === 'open').length;
+        levelReadoutEl.textContent = `${openCount} / ${levelData.bays.length} BAYS OPEN`;
+
+        // Update level tab badges
+        document.querySelectorAll('.level-tab').forEach(tab => {
+          const lvl = tab.dataset.level;
+          const cnt = LEVELS[lvl].bays.filter(b => b.status === 'open').length;
+          const badge = tab.querySelector('span:last-child');
+          if (badge) badge.textContent = cnt;
+
+          const isActive = lvl === state.level;
+          tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
+          if (isActive) {
+            tab.className = 'level-tab px-3.5 py-2 rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change';
+            if (badge) badge.className = 'font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-primary-container text-light-on-primary-container tabular-nums';
+          } else {
+            tab.className = 'level-tab px-3.5 py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:bg-light-surface-container-low font-label text-label-lg inline-flex items-center gap-2 transition-colors duration-state-change ease-state-change';
+            if (badge) badge.className = 'font-mono text-mono-sm px-1.5 py-0.5 rounded-sm bg-light-surface-container text-light-on-surface-variant tabular-nums';
+          }
+        });
+
+        northGrid.innerHTML = '';
+        southGrid.innerHTML = '';
+
+        const query = state.searchQuery.trim().toUpperCase();
+
+        levelData.bays.forEach(bay => {
+          const matchesFilter = state.filter === 'all' || bay.type === state.filter;
+          const matchesSearch = !query || bay.id.includes(query);
+          const isMatched = matchesFilter && matchesSearch;
+          const isSelected = state.selectedBayIds.includes(bay.id);
+
+          const tileStateId = isSelected
+            ? 'bay-tile-selected'
+            : bay.status === 'open'
+              ? 'bay-tile-open'
+              : bay.status === 'held'
+                ? 'bay-tile-held'
+                : 'bay-tile-occupied';
+
+          const tile = document.createElement('div');
+          tile.setAttribute('role', 'button');
+          tile.setAttribute('tabindex', '0');
+          tile.setAttribute('data-component-id', tileStateId);
+          tile.setAttribute('data-component-type', 'card');
+          tile.setAttribute('data-component-variant', 'interactive');
+          tile.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+
+          let containerClasses = 'rounded border p-3 flex flex-col gap-2 transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary ';
+          if (!isMatched) {
+            containerClasses += 'opacity-30 ';
+          }
+
+          if (isSelected) {
+            containerClasses += 'border-light-primary bg-light-primary text-light-on-primary cursor-pointer';
+          } else if (bay.status === 'open') {
+            containerClasses += 'border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface hover:border-light-primary hover:bg-light-surface-container-low cursor-pointer';
+          } else if (bay.status === 'held') {
+            containerClasses += 'border-warning bg-warning-container text-on-warning-container cursor-not-allowed';
+          } else {
+            containerClasses += 'border-light-outline-variant bg-light-surface-container text-light-on-surface-variant cursor-not-allowed';
+          }
+
+          tile.className = containerClasses;
+
+          const typeMeta = getIconForType(bay.type);
+          const statusLabel = isSelected
+            ? 'Selected'
+            : bay.status === 'open'
+              ? 'Open'
+              : bay.status === 'held'
+                ? 'Held'
+                : 'Occupied';
+
+          let badgeClasses = 'text-body-sm px-1.5 py-0.5 rounded-sm font-semibold ';
+          if (isSelected) {
+            badgeClasses += 'bg-light-primary-container text-light-on-primary';
+          } else if (bay.status === 'open') {
+            badgeClasses += 'bg-success-container text-on-success-container';
+          } else if (bay.status === 'held') {
+            badgeClasses += 'bg-light-surface-container-lowest text-on-warning-container';
+          } else {
+            badgeClasses += 'bg-light-surface-container-high text-light-on-surface-variant';
+          }
+
+          const rateColor = isSelected ? 'text-light-on-primary' : 'text-light-on-surface-variant';
+          const iconColor = isSelected ? 'text-light-on-primary' : (typeMeta ? typeMeta.color : '');
+
+          tile.innerHTML = `
+            <div class="flex items-center justify-between gap-1">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md">${bay.id}</span>
+              ${typeMeta ? `<span class="material-symbols-outlined text-body-md ${iconColor}" aria-hidden="true">${typeMeta.icon}</span>` : `<span class="font-mono text-mono-sm ${rateColor}">STD</span>`}
+            </div>
+            <div class="flex items-center justify-between gap-1">
+              <span data-design-text-token="body-sm" class="${badgeClasses}">${statusLabel}</span>
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm tabular-nums ${rateColor}">$${bay.rate.toFixed(2)}</span>
+            </div>
+          `;
+
+          const handleActivate = () => {
+            if (bay.status !== 'open') {
+              showFeedback(`Bay ${bay.id} is currently ${bay.status} until ${bay.until || '17:00'}. Select any green Open bay.`);
+              return;
+            }
+            hideFeedback();
+            state.confirmedPass = null;
+            if (state.mode === 'driver') {
+              state.selectedBayIds = isSelected ? [] : [bay.id];
+            } else {
+              if (isSelected) {
+                state.selectedBayIds = state.selectedBayIds.filter(id => id !== bay.id);
+              } else {
+                state.selectedBayIds = [...state.selectedBayIds, bay.id];
+              }
+            }
+            renderBays();
+            renderSummary();
+          };
+
+          tile.addEventListener('click', handleActivate);
+          tile.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              handleActivate();
+            }
+          });
+
+          if (bay.wing === 'north') {
+            northGrid.appendChild(tile);
+          } else {
+            southGrid.appendChild(tile);
+          }
+        });
+      }
+
+      function renderSummary() {
+        if (state.confirmedPass) {
+          summaryEmpty.classList.add('hidden');
+          summaryForm.classList.add('hidden');
+          summaryConfirmed.classList.remove('hidden');
+          return;
+        }
+
+        summaryConfirmed.classList.add('hidden');
+
+        if (state.selectedBayIds.length === 0) {
+          summaryEmpty.classList.remove('hidden');
+          summaryForm.classList.add('hidden');
+          return;
+        }
+
+        summaryEmpty.classList.add('hidden');
+        summaryForm.classList.remove('hidden');
+
+        const levelData = LEVELS[state.level];
+        const selectedBays = levelData.bays.filter(b => state.selectedBayIds.includes(b.id));
+        const durationHours = Number(durationSelect.value);
+        const startTime = arrivalSelect.value;
+        const endTime = computeEndTime(startTime, durationHours);
+
+        const subtotal = selectedBays.reduce((acc, b) => acc + b.rate * durationHours, 0);
+        const fleetDiscount = state.mode === 'fleet' && selectedBays.length >= 2 ? subtotal * 0.15 : 0;
+        const total = subtotal - fleetDiscount;
+
+        totalPriceEl.textContent = `$${total.toFixed(2)}`;
+        const discountNote = fleetDiscount > 0 ? ' · 15% Fleet discount applied' : '';
+        selectedWindowSummary.textContent = `Level ${state.level} · ${startTime}–${endTime} (${durationHours}h)${discountNote}`;
+
+        const btnLabel = confirmBtn.querySelector('span[data-design-text-token="label-lg"]');
+        if (selectedBays.length === 1) {
+          btnLabel.textContent = `Reserve Bay ${selectedBays[0].id}`;
+        } else {
+          btnLabel.textContent = `Reserve ${selectedBays.length} Bays`;
+        }
+
+        selectedChipsContainer.innerHTML = '';
+        selectedBays.forEach(b => {
+          const chip = document.createElement('span');
+          chip.setAttribute('data-component-id', 'chip-input');
+          chip.setAttribute('data-component-type', 'chip');
+          chip.setAttribute('data-component-variant', 'input');
+          chip.className = 'inline-flex items-center gap-1.5 pl-3 pr-2 py-1 rounded border border-light-outline-variant bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm';
+          chip.innerHTML = `
+            <span data-design-text-token="mono-sm">BAY ${b.id}</span>
+            <button type="button" aria-label="Remove BAY ${b.id}" class="inline-flex items-center justify-center rounded-sm hover:bg-light-surface-container-high p-0.5 text-light-on-secondary-container">
+              <span class="material-symbols-outlined text-body-sm">close</span>
+            </button>
+          `;
+          chip.querySelector('button').addEventListener('click', () => {
+            state.selectedBayIds = state.selectedBayIds.filter(id => id !== b.id);
+            renderBays();
+            renderSummary();
+          });
+          selectedChipsContainer.appendChild(chip);
+        });
+      }
+
+      function renderPassesView() {
+        passesListGrid.innerHTML = '';
+        if (state.passes.length === 0) {
+          passesListGrid.innerHTML = `
+            <div class="md:col-span-2 bg-light-surface-container-lowest border border-light-outline-variant rounded p-8 text-center flex flex-col items-center gap-3">
+              <span class="material-symbols-outlined text-display-lg text-light-on-surface-variant" aria-hidden="true">qr_code_2</span>
+              <h2 class="font-headline text-headline-md text-light-on-surface">No active gate passes</h2>
+              <p class="text-body-md text-light-on-surface-variant">Reserve an open bay on the Live Slot Map to generate a digital LPR pass.</p>
+            </div>
+          `;
+          return;
+        }
+
+        state.passes.forEach(pass => {
+          const card = document.createElement('article');
+          card.className = 'bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex flex-col justify-between gap-4';
+          card.innerHTML = `
+            <div class="flex items-start justify-between gap-4">
+              <div class="flex flex-col gap-1">
+                <div class="flex items-center gap-2">
+                  <span class="font-mono text-mono-sm px-2 py-0.5 rounded-sm bg-success-container text-on-success-container">ACTIVE PASS</span>
+                  <span class="font-mono text-mono-sm text-light-on-surface-variant">${pass.id}</span>
+                </div>
+                <h2 class="font-headline text-headline-md text-light-on-surface">Level ${pass.level} · Bay ${pass.bays.join(', ')}</h2>
+                <p class="font-mono text-mono-sm text-light-on-surface-variant">Plate ${pass.plate} · ${pass.startTime}–${pass.endTime} · $${pass.total.toFixed(2)}</p>
+              </div>
+              <div class="flex flex-col items-end">
+                <span class="text-body-sm text-light-on-surface-variant">Remaining</span>
+                <span class="pass-countdown font-mono text-mono-md text-light-primary tabular-nums" data-pass-id="${pass.id}">${formatCountdown(pass.remainingSec)}</span>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-light-outline-variant">
+              <span class="text-body-sm text-light-on-surface-variant">LPR Gate A &amp; Exit B enabled</span>
+              <div class="flex items-center gap-2">
+                <button type="button" class="extend-pass-btn px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                  +1 hr ($3.50)
+                </button>
+                <button type="button" class="release-pass-btn px-3 py-1.5 rounded border border-light-error text-light-error bg-light-surface-container-lowest font-label text-body-sm font-semibold hover:bg-light-error-container transition-colors duration-state-change ease-state-change">
+                  Release Bay
+                </button>
+              </div>
+            </div>
+          `;
+
+          card.querySelector('.extend-pass-btn').addEventListener('click', () => {
+            pass.durationHours += 1;
+            pass.endTime = computeEndTime(pass.startTime, pass.durationHours);
+            pass.total += 3.50;
+            pass.remainingSec += 3600;
+            LEVELS[pass.level].bays.forEach(b => {
+              if (pass.bays.includes(b.id)) b.until = pass.endTime;
+            });
+            renderPassesView();
+          });
+
+          card.querySelector('.release-pass-btn').addEventListener('click', () => {
+            LEVELS[pass.level].bays.forEach(b => {
+              if (pass.bays.includes(b.id)) {
+                b.status = 'open';
+                delete b.until;
+              }
+            });
+            state.passes = state.passes.filter(p => p.id !== pass.id);
+            updatePassBadges();
+            renderBays();
+            renderPassesView();
+          });
+
+          passesListGrid.appendChild(card);
+        });
+      }
+
+      function renderGatesView() {
+        const allBays = Object.values(LEVELS).flatMap(l => l.bays);
+        const totalCount = allBays.length;
+        const openCount = allBays.filter(b => b.status === 'open').length;
+        const occupiedOrHeld = totalCount - openCount;
+        const occupancyPct = Math.round((occupiedOrHeld / totalCount) * 100);
+        const activeRevenue = state.passes.reduce((sum, p) => sum + p.total, 284.50);
+
+        gatesKpiGrid.innerHTML = `
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex flex-col gap-1">
+            <span class="text-body-sm text-light-on-surface-variant">Facility Occupancy</span>
+            <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">${occupancyPct}%</span>
+            <span class="font-mono text-mono-sm text-light-primary tabular-nums">${occupiedOrHeld} of ${totalCount} bays active</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex flex-col gap-1">
+            <span class="text-body-sm text-light-on-surface-variant">Open Capacity</span>
+            <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">${openCount} Bays</span>
+            <span class="font-mono text-mono-sm text-on-success-container bg-success-container px-2 py-0.5 rounded-sm self-start">ALL GATES NOMINAL</span>
+          </div>
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-5 flex flex-col gap-1">
+            <span class="text-body-sm text-light-on-surface-variant">Today's Gate Revenue</span>
+            <span class="font-headline text-headline-lg text-light-on-surface tabular-nums">$${activeRevenue.toFixed(2)}</span>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${state.passes.length} active digital passes</span>
+          </div>
+        `;
+
+        gatesLevelBars.innerHTML = '';
+        Object.entries(LEVELS).forEach(([lvlKey, lvlData]) => {
+          const total = lvlData.bays.length;
+          const used = lvlData.bays.filter(b => b.status !== 'open').length;
+          const pct = Math.round((used / total) * 100);
+          const row = document.createElement('div');
+          row.className = 'flex flex-col gap-1.5';
+          row.innerHTML = `
+            <div class="flex items-center justify-between text-body-sm">
+              <span class="font-semibold text-light-on-surface">${lvlData.title}</span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">${used}/${total} occupied (${pct}%)</span>
+            </div>
+            <div class="w-full h-2.5 rounded-sm bg-light-surface-container overflow-hidden border border-light-outline-variant">
+              <div class="h-full bg-light-primary" style="width: ${pct}%"></div>
+            </div>
+          `;
+          gatesLevelBars.appendChild(row);
+        });
+
+        lprEventLog.innerHTML = '';
+        state.lprEvents.slice(0, 6).forEach(ev => {
+          const item = document.createElement('div');
+          item.className = 'rounded border border-light-outline-variant bg-light-surface-container-low px-3 py-2 flex items-center justify-between gap-2';
+          item.innerHTML = `
+            <div class="flex flex-col">
+              <span class="font-mono text-mono-sm text-light-on-surface">${ev.plate} · ${ev.bay}</span>
+              <span class="text-body-sm text-light-on-surface-variant">${ev.action}</span>
+            </div>
+            <div class="flex flex-col items-end">
+              <span class="font-mono text-mono-sm text-light-primary">${ev.time}</span>
+              <span class="text-body-sm text-light-on-surface-variant">${ev.gate}</span>
+            </div>
+          `;
+          lprEventLog.appendChild(item);
+        });
+      }
+
+      // Live countdown tick
+      setInterval(() => {
+        state.passes.forEach(p => {
+          if (p.remainingSec > 0) p.remainingSec -= 1;
+        });
+        if (state.view === 'passes') {
+          document.querySelectorAll('.pass-countdown').forEach(el => {
+            const p = state.passes.find(x => x.id === el.dataset.passId);
+            if (p) el.textContent = formatCountdown(p.remainingSec);
+          });
+        }
+      }, 1000);
+
+      // Event Listeners
+      document.querySelectorAll('.nav-tab, .nav-tab-mobile').forEach(btn => {
+        btn.addEventListener('click', () => switchView(btn.dataset.view));
+      });
+
+      viewAllPassesBtn.addEventListener('click', () => switchView('passes'));
+      passesBackToMapBtn.addEventListener('click', () => switchView('map'));
+
+      baySearchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value;
+        renderBays();
+      });
+
+      simulateLprBtn.addEventListener('click', () => {
+        const lvl = LEVELS[state.level];
+        const openBay = lvl.bays.find(b => b.status === 'open');
+        if (!openBay) return;
+        openBay.status = 'occupied';
+        openBay.until = '18:30';
+        const plates = ['CA-9XLP41', 'EV-310MNR', 'TX-882KLP', 'WA-519BZT'];
+        const plate = plates[Math.floor(Math.random() * plates.length)];
+        const now = new Date();
+        const ts = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
+        state.lprEvents.unshift({
+          time: ts,
+          gate: 'ENTRY A · CAM 01',
+          plate,
+          bay: `${state.level} · ${openBay.id}`,
+          action: 'Walk-in LPR Session'
+        });
+        renderBays();
+        renderGatesView();
+      });
+
+      document.querySelectorAll('.level-tab').forEach(tab => {
+        tab.addEventListener('click', () => {
+          state.level = tab.dataset.level;
+          state.selectedBayIds = [];
+          state.confirmedPass = null;
+          hideFeedback();
+          renderBays();
+          renderSummary();
+        });
+      });
+
+      document.querySelectorAll('.filter-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          state.filter = chip.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach(c => {
+            const active = c.dataset.filter === state.filter;
+            c.setAttribute('aria-pressed', active ? 'true' : 'false');
+            if (active) {
+              c.className = 'filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-primary bg-light-primary text-light-on-primary font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center gap-1.5 px-3 py-1.5 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low';
+            }
+          });
+          renderBays();
+        });
+      });
+
+      modeDriverBtn.addEventListener('click', () => {
+        state.mode = 'driver';
+        if (state.selectedBayIds.length > 1) {
+          state.selectedBayIds = [state.selectedBayIds[0]];
+        }
+        modeDriverBtn.setAttribute('aria-pressed', 'true');
+        modeFleetBtn.setAttribute('aria-pressed', 'false');
+        modeDriverBtn.className = 'px-3 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold border border-light-outline-variant transition-colors duration-state-change ease-state-change';
+        modeFleetBtn.className = 'px-3 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change';
+        modeHelperText.textContent = 'Driver mode: click any open bay to select';
+        renderBays();
+        renderSummary();
+      });
+
+      modeFleetBtn.addEventListener('click', () => {
+        state.mode = 'fleet';
+        modeFleetBtn.setAttribute('aria-pressed', 'true');
+        modeDriverBtn.setAttribute('aria-pressed', 'false');
+        modeFleetBtn.className = 'px-3 py-1.5 rounded-sm bg-light-surface-container-lowest text-light-on-surface font-label text-body-sm font-semibold border border-light-outline-variant transition-colors duration-state-change ease-state-change';
+        modeDriverBtn.className = 'px-3 py-1.5 rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-body-sm font-semibold transition-colors duration-state-change ease-state-change';
+        modeHelperText.textContent = 'Fleet mode: select multiple bays for batch pass (15% off 2+)';
+        renderBays();
+        renderSummary();
+      });
+
+      arrivalSelect.addEventListener('change', renderSummary);
+      durationSelect.addEventListener('change', renderSummary);
+
+      clearSelectionBtn.addEventListener('click', () => {
+        state.selectedBayIds = [];
+        renderBays();
+        renderSummary();
+      });
+
+      quickPickBtn.addEventListener('click', () => {
+        const levelData = LEVELS[state.level];
+        const firstOpen = levelData.bays.find(b => b.status === 'open' && (state.filter === 'all' || b.type === state.filter));
+        if (firstOpen) {
+          state.selectedBayIds = [firstOpen.id];
+          hideFeedback();
+          renderBays();
+          renderSummary();
+        } else {
+          showFeedback('No open bays match the active filter on this level. Try switching levels or clearing filters.');
+        }
+      });
+
+      summaryForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (state.selectedBayIds.length === 0) return;
+
+        const levelData = LEVELS[state.level];
+        const durationHours = Number(durationSelect.value);
+        const startTime = arrivalSelect.value;
+        const endTime = computeEndTime(startTime, durationHours);
+        const plate = (plateInput.value || 'CA-7TRK92').trim().toUpperCase();
+
+        let subtotal = 0;
+        const bookedIds = [...state.selectedBayIds];
+        levelData.bays.forEach(b => {
+          if (bookedIds.includes(b.id)) {
+            b.status = 'held';
+            b.until = endTime;
+            subtotal += b.rate * durationHours;
+          }
+        });
+
+        const fleetDiscount = state.mode === 'fleet' && bookedIds.length >= 2 ? subtotal * 0.15 : 0;
+        const total = subtotal - fleetDiscount;
+        const passCode = '#MP-' + Math.floor(1000 + Math.random() * 9000);
+
+        state.passes.unshift({
+          id: passCode,
+          level: state.level,
+          bays: bookedIds,
+          plate,
+          startTime,
+          endTime,
+          durationHours,
+          total,
+          remainingSec: durationHours * 3600
+        });
+        updatePassBadges();
+
+        const now = new Date();
+        const ts = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}:${String(now.getSeconds()).padStart(2, '0')}`;
+        state.lprEvents.unshift({
+          time: ts,
+          gate: 'RESERVE API',
+          plate,
+          bay: `${state.level} · ${bookedIds.join(', ')}`,
+          action: `Issued Pass ${passCode}`
+        });
+
+        state.confirmedPass = {
+          id: passCode,
+          bays: bookedIds,
+          endTime,
+          plate,
+          total
+        };
+
+        passIdReadout.textContent = passCode;
+        passHeadline.textContent = bookedIds.length === 1
+          ? `Bay ${bookedIds[0]} reserved until ${endTime}`
+          : `${bookedIds.length} bays (${bookedIds.join(', ')}) reserved until ${endTime}`;
+        passDetails.textContent = `Plate ${plate} · Level ${state.level} · $${total.toFixed(2)} confirmed`;
+
+        state.selectedBayIds = [];
+        renderBays();
+        renderSummary();
+      });
+
+      bookAnotherBtn.addEventListener('click', () => {
+        state.confirmedPass = null;
+        renderBays();
+        renderSummary();
+      });
+
+      feedbackDismiss.addEventListener('click', hideFeedback);
+
+      // Initial render
+      updatePassBadges();
+      renderBays();
+      renderSummary();
+    })();
+  </script>
+
+
+</body></html>

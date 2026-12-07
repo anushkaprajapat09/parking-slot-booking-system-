@@ -1,0 +1,6 @@
+{
+  "name": "MetroPark — Central Civic Garage",
+  "description": "Live parking slot map, LPR digital gate pass booking, active reservations management, and occupancy gate console for MetroPark Central Civic Garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
